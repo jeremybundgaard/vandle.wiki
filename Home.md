@@ -1,3 +1,3 @@
 Welcome to the vandle wiki!
 
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+![](/home/jeremy/gdrive/work/VANDLE/plots/eventDisplay.gif)
